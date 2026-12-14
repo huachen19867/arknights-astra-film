@@ -1,0 +1,292 @@
+{
+  "fps": 24,
+  "sample_rate": 48000,
+  "bpm": 144,
+  "shots": {
+    "S01": {
+      "start": 0,
+      "end": 160
+    },
+    "S02": {
+      "start": 160,
+      "end": 320
+    },
+    "S03": {
+      "start": 320,
+      "end": 480
+    },
+    "S04": {
+      "start": 480,
+      "end": 640
+    },
+    "S05": {
+      "start": 640,
+      "end": 800
+    },
+    "S06": {
+      "start": 800,
+      "end": 960
+    },
+    "S07": {
+      "start": 960,
+      "end": 1120
+    },
+    "S08": {
+      "start": 1120,
+      "end": 1280
+    },
+    "S09": {
+      "start": 1280,
+      "end": 1440
+    },
+    "S10": {
+      "start": 1440,
+      "end": 1600
+    },
+    "S11": {
+      "start": 1600,
+      "end": 1760
+    },
+    "S12": {
+      "start": 1760,
+      "end": 1920
+    },
+    "S13": {
+      "start": 1920,
+      "end": 2080
+    },
+    "S14": {
+      "start": 2080,
+      "end": 2240
+    },
+    "S15": {
+      "start": 2240,
+      "end": 2400
+    },
+    "S16": {
+      "start": 2400,
+      "end": 2560
+    },
+    "S17": {
+      "start": 2560,
+      "end": 2880
+    },
+    "S18": {
+      "start": 2880,
+      "end": 3120
+    },
+    "S19": {
+      "start": 3120,
+      "end": 3440
+    },
+    "S20": {
+      "start": 3440,
+      "end": 3680
+    },
+    "S21": {
+      "start": 3680,
+      "end": 3920
+    },
+    "S22": {
+      "start": 3920,
+      "end": 4320
+    },
+    "S23": {
+      "start": 4320,
+      "end": 4480
+    },
+    "S24": {
+      "start": 4480,
+      "end": 4640
+    },
+    "S25": {
+      "start": 4640,
+      "end": 4800
+    },
+    "S26": {
+      "start": 4800,
+      "end": 4960
+    },
+    "S27": {
+      "start": 4960,
+      "end": 5280
+    },
+    "S28": {
+      "start": 5280,
+      "end": 5760
+    }
+  },
+  "events": [
+    {
+      "id": "env_ash_wind",
+      "frame": 0,
+      "bar": 0,
+      "shot": "S01",
+      "local_frame": 0,
+      "sample": 0,
+      "description": "切城雪灰冷风底噪 + 远方低沉天灾警报脉冲"
+    },
+    {
+      "id": "babel_chime",
+      "frame": 200,
+      "bar": 5,
+      "shot": "S02",
+      "local_frame": 40,
+      "sample": 400000,
+      "description": "巴别塔回忆泛音钟鸣（长混响）"
+    },
+    {
+      "id": "chixiao_draw",
+      "frame": 840,
+      "bar": 21,
+      "shot": "S06",
+      "local_frame": 40,
+      "sample": 1680000,
+      "description": "赤霄出鞘高频金属啸叫 + 火焰蒸腾暴雨声"
+    },
+    {
+      "id": "manga_triple_slash",
+      "frame": 1120,
+      "bar": 28,
+      "shot": "S08",
+      "local_frame": 0,
+      "sample": 2240000,
+      "description": "三格斜切漫画分镜卡点重击（3 次干脆水墨斩击）"
+    },
+    {
+      "id": "manga_triple_slash",
+      "frame": 1140,
+      "bar": 28,
+      "shot": "S08",
+      "local_frame": 20,
+      "sample": 2280000,
+      "description": "三格斜切漫画分镜卡点重击（3 次干脆水墨斩击）"
+    },
+    {
+      "id": "manga_triple_slash",
+      "frame": 1160,
+      "bar": 29,
+      "shot": "S08",
+      "local_frame": 40,
+      "sample": 2320000,
+      "description": "三格斜切漫画分镜卡点重击（3 次干脆水墨斩击）"
+    },
+    {
+      "id": "letter_opener",
+      "frame": 1470,
+      "bar": 36,
+      "shot": "S10",
+      "local_frame": 30,
+      "sample": 2940000,
+      "description": "黄铜拆信刀划开信封的清脆 Foley 撕纸声"
+    },
+    {
+      "id": "paper_fold_freeze",
+      "frame": 1680,
+      "bar": 42,
+      "shot": "S11",
+      "local_frame": 80,
+      "sample": 3360000,
+      "description": "玛恩纳工整合报声 + 全场雨声瞬间低通滤波悬停"
+    },
+    {
+      "id": "unshone_glory_drop",
+      "frame": 1760,
+      "bar": 44,
+      "shot": "S12",
+      "local_frame": 0,
+      "sample": 3520000,
+      "description": "2 帧静音后的龙吟拔剑 + 极重 Sub Drop + 撕裂雨幕气浪"
+    },
+    {
+      "id": "radiant_spear_hit",
+      "frame": 1960,
+      "bar": 49,
+      "shot": "S13",
+      "local_frame": 40,
+      "sample": 3920000,
+      "description": "耀骑士剑枪坠地钟鸣谐波 + 环形地震冲击波"
+    },
+    {
+      "id": "texas_sword_rain",
+      "frame": 2280,
+      "bar": 57,
+      "shot": "S15",
+      "local_frame": 40,
+      "sample": 4560000,
+      "description": "银针剑雨密集金属钉入石板的立体声连响"
+    },
+    {
+      "id": "abyss_submerge",
+      "frame": 2520,
+      "bar": 63,
+      "shot": "S16",
+      "local_frame": 120,
+      "sample": 5040000,
+      "description": "雨水坠入深海的低频水下闷响与远古巨兽低鸣"
+    },
+    {
+      "id": "cello_bow_draw",
+      "frame": 2920,
+      "bar": 73,
+      "shot": "S18",
+      "local_frame": 40,
+      "sample": 5840000,
+      "description": "塑心弓毛擦弦起音的真实松香质感"
+    },
+    {
+      "id": "rice_field_breeze",
+      "frame": 3200,
+      "bar": 80,
+      "shot": "S19",
+      "local_frame": 80,
+      "sample": 6400000,
+      "description": "大炎稻浪沙沙风声 + 清脆竹风铃"
+    },
+    {
+      "id": "sky_dome_shatter",
+      "frame": 4120,
+      "bar": 103,
+      "shot": "S22",
+      "local_frame": 200,
+      "sample": 8240000,
+      "description": "《孤星》天幕如巨型玻璃穹顶龟裂崩碎的晶莹爆裂声"
+    },
+    {
+      "id": "mon3tr_crystal",
+      "frame": 4520,
+      "bar": 113,
+      "shot": "S24",
+      "local_frame": 40,
+      "sample": 9040000,
+      "description": "Mon3tr 冰冷多面体结晶展开与高频尖啸"
+    },
+    {
+      "id": "logos_brush_spell",
+      "frame": 4680,
+      "bar": 117,
+      "shot": "S25",
+      "local_frame": 40,
+      "sample": 9360000,
+      "description": "骨笔落墨水滴共鸣 + 空灵泛音法阵展开"
+    },
+    {
+      "id": "wisadel_cannon",
+      "frame": 4840,
+      "bar": 121,
+      "shot": "S26",
+      "local_frame": 40,
+      "sample": 9680000,
+      "description": "炮口高频蓄能上扫 → 多重裂空爆裂轰鸣"
+    },
+    {
+      "id": "dawn_water_drop",
+      "frame": 5285,
+      "bar": 132,
+      "shot": "S28",
+      "local_frame": 5,
+      "sample": 10570000,
+      "description": "全场骤停后的一滴清澈水珠落入积水（空灵长混响）"
+    }
+  ]
+}

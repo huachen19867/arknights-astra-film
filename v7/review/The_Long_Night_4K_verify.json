@@ -1,0 +1,24 @@
+{
+  "size": 516077093,
+  "params": [
+    3840.0,
+    2160.0,
+    60.0,
+    7200.0
+  ],
+  "chapters": 8,
+  "audio": [
+    {
+      "max_sample_offset": 0,
+      "samples": 5760000,
+      "peak": 0.8521678447723389
+    },
+    {
+      "max_sample_offset": 0,
+      "samples": 5760000,
+      "peak": 0.8143366575241089
+    }
+  ],
+  "frames": 7200,
+  "max_clock_error_ms": 1.4551915228366852e-11
+}

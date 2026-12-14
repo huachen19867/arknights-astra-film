@@ -1,0 +1,22 @@
+{
+  "eyes_nose_mouth": {
+    "pixels": 8549,
+    "exact": 8549,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "hair_ears_neck": {
+    "pixels": 41239,
+    "exact": 41239,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "bust": {
+    "pixels": 184325,
+    "exact": 184325,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "source": "refs\\local\\char_4064_mlynar\\char_4064_mlynar--char_4064_mlynar_1.png",
+  "pass": "Neutral camera at source scale, material only, alpha >= 250. Does not measure posed or compressed frames."
+}

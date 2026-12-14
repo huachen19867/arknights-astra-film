@@ -1,0 +1,74 @@
+{
+  "4064_mlynar": {
+    "pixels": 8549,
+    "exact": 8549,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "249_mlyss": {
+    "pixels": 14632,
+    "exact": 14632,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "010_chen": {
+    "pixels": 9293,
+    "exact": 9293,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "002_amiya": {
+    "pixels": 11836,
+    "exact": 11836,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "1014_nearl2": {
+    "pixels": 14527,
+    "exact": 14527,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "1028_texas2": {
+    "pixels": 16244,
+    "exact": 16244,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "1012_skadi2": {
+    "pixels": 14865,
+    "exact": 14865,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "245_cello": {
+    "pixels": 11283,
+    "exact": 11283,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "2025_shu": {
+    "pixels": 12046,
+    "exact": 12046,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "003_kalts": {
+    "pixels": 14384,
+    "exact": 14384,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "4133_logos": {
+    "pixels": 10879,
+    "exact": 10879,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  },
+  "1035_wisdel": {
+    "pixels": 11991,
+    "exact": 11991,
+    "max_abs": 0.0,
+    "mean_abs": 0.0
+  }
+}

@@ -1,0 +1,1431 @@
+[
+  {
+    "bar": 0,
+    "startFrame": 0,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 1,
+    "startFrame": 40,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 2,
+    "startFrame": 80,
+    "chord": "Bb9",
+    "line": []
+  },
+  {
+    "bar": 3,
+    "startFrame": 120,
+    "chord": "As",
+    "line": []
+  },
+  {
+    "bar": 4,
+    "startFrame": 160,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 5,
+    "startFrame": 200,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 6,
+    "startFrame": 240,
+    "chord": "Bb9",
+    "line": []
+  },
+  {
+    "bar": 7,
+    "startFrame": 280,
+    "chord": "As",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 8,
+    "startFrame": 320,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 9,
+    "startFrame": 360,
+    "chord": "Dm",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 10,
+    "startFrame": 400,
+    "chord": "Bb9",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 11,
+    "startFrame": 440,
+    "chord": "As",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 12,
+    "startFrame": 480,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 13,
+    "startFrame": 520,
+    "chord": "Dm",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 14,
+    "startFrame": 560,
+    "chord": "Bb9",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 15,
+    "startFrame": 600,
+    "chord": "As",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 16,
+    "startFrame": 640,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 17,
+    "startFrame": 680,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 18,
+    "startFrame": 720,
+    "chord": "C",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 19,
+    "startFrame": 760,
+    "chord": "Dm",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 20,
+    "startFrame": 800,
+    "chord": "Gm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 21,
+    "startFrame": 840,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 22,
+    "startFrame": 880,
+    "chord": "C",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 23,
+    "startFrame": 920,
+    "chord": "A7",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 24,
+    "startFrame": 960,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 25,
+    "startFrame": 1000,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 26,
+    "startFrame": 1040,
+    "chord": "C",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 27,
+    "startFrame": 1080,
+    "chord": "Dm",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 28,
+    "startFrame": 1120,
+    "chord": "Gm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 29,
+    "startFrame": 1160,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 30,
+    "startFrame": 1200,
+    "chord": "C",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 31,
+    "startFrame": 1240,
+    "chord": "A7",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 32,
+    "startFrame": 1280,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 33,
+    "startFrame": 1320,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 34,
+    "startFrame": 1360,
+    "chord": "Bb",
+    "line": []
+  },
+  {
+    "bar": 35,
+    "startFrame": 1400,
+    "chord": "A7",
+    "line": []
+  },
+  {
+    "bar": 36,
+    "startFrame": 1440,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 37,
+    "startFrame": 1480,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 38,
+    "startFrame": 1520,
+    "chord": "Bb",
+    "line": []
+  },
+  {
+    "bar": 39,
+    "startFrame": 1560,
+    "chord": "A7",
+    "line": []
+  },
+  {
+    "bar": 40,
+    "startFrame": 1600,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 41,
+    "startFrame": 1640,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 42,
+    "startFrame": 1680,
+    "chord": "Bb",
+    "line": []
+  },
+  {
+    "bar": 43,
+    "startFrame": 1720,
+    "chord": "A7",
+    "line": []
+  },
+  {
+    "bar": 44,
+    "startFrame": 1760,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 45,
+    "startFrame": 1800,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 46,
+    "startFrame": 1840,
+    "chord": "F",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 47,
+    "startFrame": 1880,
+    "chord": "C",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 48,
+    "startFrame": 1920,
+    "chord": "Dm",
+    "line": [
+      74,
+      81,
+      77,
+      76
+    ]
+  },
+  {
+    "bar": 49,
+    "startFrame": 1960,
+    "chord": "Bb",
+    "line": [
+      74,
+      69,
+      72,
+      74
+    ]
+  },
+  {
+    "bar": 50,
+    "startFrame": 2000,
+    "chord": "F",
+    "line": [
+      77,
+      74,
+      72,
+      69
+    ]
+  },
+  {
+    "bar": 51,
+    "startFrame": 2040,
+    "chord": "C",
+    "line": [
+      76,
+      74,
+      69,
+      73
+    ]
+  },
+  {
+    "bar": 52,
+    "startFrame": 2080,
+    "chord": "Cm",
+    "line": []
+  },
+  {
+    "bar": 53,
+    "startFrame": 2120,
+    "chord": "Ab",
+    "line": []
+  },
+  {
+    "bar": 54,
+    "startFrame": 2160,
+    "chord": "Fm7",
+    "line": []
+  },
+  {
+    "bar": 55,
+    "startFrame": 2200,
+    "chord": "G7",
+    "line": []
+  },
+  {
+    "bar": 56,
+    "startFrame": 2240,
+    "chord": "Cm",
+    "line": []
+  },
+  {
+    "bar": 57,
+    "startFrame": 2280,
+    "chord": "Ab",
+    "line": []
+  },
+  {
+    "bar": 58,
+    "startFrame": 2320,
+    "chord": "Fm7",
+    "line": []
+  },
+  {
+    "bar": 59,
+    "startFrame": 2360,
+    "chord": "G7",
+    "line": []
+  },
+  {
+    "bar": 60,
+    "startFrame": 2400,
+    "chord": "Cm9",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 61,
+    "startFrame": 2440,
+    "chord": "Eb",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 62,
+    "startFrame": 2480,
+    "chord": "Ab7",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 63,
+    "startFrame": 2520,
+    "chord": "Gs",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 64,
+    "startFrame": 2560,
+    "chord": "Cm9",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 65,
+    "startFrame": 2600,
+    "chord": "Eb",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 66,
+    "startFrame": 2640,
+    "chord": "Ab7",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 67,
+    "startFrame": 2680,
+    "chord": "Gs",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 68,
+    "startFrame": 2720,
+    "chord": "Cm9",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 69,
+    "startFrame": 2760,
+    "chord": "Eb",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 70,
+    "startFrame": 2800,
+    "chord": "Ab7",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 71,
+    "startFrame": 2840,
+    "chord": "Gs",
+    "line": [
+      72,
+      70,
+      67,
+      65,
+      63,
+      67,
+      72,
+      74,
+      75,
+      77,
+      75,
+      74
+    ]
+  },
+  {
+    "bar": 72,
+    "startFrame": 2880,
+    "chord": "Gm",
+    "line": [
+      55,
+      62,
+      65,
+      67
+    ]
+  },
+  {
+    "bar": 73,
+    "startFrame": 2920,
+    "chord": "Eb",
+    "line": [
+      63,
+      62,
+      58,
+      55
+    ]
+  },
+  {
+    "bar": 74,
+    "startFrame": 2960,
+    "chord": "Cm",
+    "line": [
+      60,
+      63,
+      67,
+      72
+    ]
+  },
+  {
+    "bar": 75,
+    "startFrame": 3000,
+    "chord": "D7",
+    "line": [
+      69,
+      66,
+      62,
+      57
+    ]
+  },
+  {
+    "bar": 76,
+    "startFrame": 3040,
+    "chord": "Gm",
+    "line": [
+      58,
+      62,
+      67,
+      69
+    ]
+  },
+  {
+    "bar": 77,
+    "startFrame": 3080,
+    "chord": "Eb",
+    "line": [
+      70,
+      67,
+      62,
+      57
+    ]
+  },
+  {
+    "bar": 78,
+    "startFrame": 3120,
+    "chord": "D5",
+    "line": [
+      74,
+      76,
+      81,
+      83
+    ]
+  },
+  {
+    "bar": 79,
+    "startFrame": 3160,
+    "chord": "G9",
+    "line": [
+      86,
+      83,
+      81,
+      76
+    ]
+  },
+  {
+    "bar": 80,
+    "startFrame": 3200,
+    "chord": "As",
+    "line": [
+      78,
+      81,
+      76,
+      74
+    ]
+  },
+  {
+    "bar": 81,
+    "startFrame": 3240,
+    "chord": "Bs",
+    "line": [
+      71,
+      74,
+      76,
+      78
+    ]
+  },
+  {
+    "bar": 82,
+    "startFrame": 3280,
+    "chord": "D5",
+    "line": [
+      81,
+      86,
+      88,
+      86
+    ]
+  },
+  {
+    "bar": 83,
+    "startFrame": 3320,
+    "chord": "G9",
+    "line": [
+      83,
+      81,
+      78,
+      76
+    ]
+  },
+  {
+    "bar": 84,
+    "startFrame": 3360,
+    "chord": "As",
+    "line": [
+      74,
+      71,
+      69,
+      64
+    ]
+  },
+  {
+    "bar": 85,
+    "startFrame": 3400,
+    "chord": "Bs",
+    "line": [
+      74,
+      76,
+      81,
+      83
+    ]
+  },
+  {
+    "bar": 86,
+    "startFrame": 3440,
+    "chord": "D5",
+    "line": [
+      86,
+      83,
+      81,
+      76
+    ]
+  },
+  {
+    "bar": 87,
+    "startFrame": 3480,
+    "chord": "G9",
+    "line": [
+      78,
+      81,
+      76,
+      74
+    ]
+  },
+  {
+    "bar": 88,
+    "startFrame": 3520,
+    "chord": "As",
+    "line": [
+      71,
+      74,
+      76,
+      78
+    ]
+  },
+  {
+    "bar": 89,
+    "startFrame": 3560,
+    "chord": "Bs",
+    "line": [
+      81,
+      86,
+      88,
+      86
+    ]
+  },
+  {
+    "bar": 90,
+    "startFrame": 3600,
+    "chord": "D5",
+    "line": [
+      83,
+      81,
+      78,
+      76
+    ]
+  },
+  {
+    "bar": 91,
+    "startFrame": 3640,
+    "chord": "G9",
+    "line": [
+      74,
+      71,
+      69,
+      64
+    ]
+  },
+  {
+    "bar": 92,
+    "startFrame": 3680,
+    "chord": "F7",
+    "line": []
+  },
+  {
+    "bar": 93,
+    "startFrame": 3720,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 94,
+    "startFrame": 3760,
+    "chord": "Dm9",
+    "line": []
+  },
+  {
+    "bar": 95,
+    "startFrame": 3800,
+    "chord": "Bb7",
+    "line": []
+  },
+  {
+    "bar": 96,
+    "startFrame": 3840,
+    "chord": "F7",
+    "line": []
+  },
+  {
+    "bar": 97,
+    "startFrame": 3880,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 98,
+    "startFrame": 3920,
+    "chord": "Dm9",
+    "line": []
+  },
+  {
+    "bar": 99,
+    "startFrame": 3960,
+    "chord": "Bb7",
+    "line": []
+  },
+  {
+    "bar": 100,
+    "startFrame": 4000,
+    "chord": "F7",
+    "line": []
+  },
+  {
+    "bar": 101,
+    "startFrame": 4040,
+    "chord": "CE",
+    "line": []
+  },
+  {
+    "bar": 102,
+    "startFrame": 4080,
+    "chord": "G",
+    "line": []
+  },
+  {
+    "bar": 103,
+    "startFrame": 4120,
+    "chord": "G",
+    "line": []
+  },
+  {
+    "bar": 104,
+    "startFrame": 4160,
+    "chord": "A",
+    "line": []
+  },
+  {
+    "bar": 105,
+    "startFrame": 4200,
+    "chord": "A",
+    "line": []
+  },
+  {
+    "bar": 106,
+    "startFrame": 4240,
+    "chord": "G",
+    "line": []
+  },
+  {
+    "bar": 107,
+    "startFrame": 4280,
+    "chord": "A",
+    "line": []
+  },
+  {
+    "bar": 108,
+    "startFrame": 4320,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 109,
+    "startFrame": 4360,
+    "chord": "Eb",
+    "line": []
+  },
+  {
+    "bar": 110,
+    "startFrame": 4400,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 111,
+    "startFrame": 4440,
+    "chord": "A7",
+    "line": []
+  },
+  {
+    "bar": 112,
+    "startFrame": 4480,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 113,
+    "startFrame": 4520,
+    "chord": "Eb",
+    "line": []
+  },
+  {
+    "bar": 114,
+    "startFrame": 4560,
+    "chord": "Dm",
+    "line": []
+  },
+  {
+    "bar": 115,
+    "startFrame": 4600,
+    "chord": "A7",
+    "line": []
+  },
+  {
+    "bar": 116,
+    "startFrame": 4640,
+    "chord": "Em",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 117,
+    "startFrame": 4680,
+    "chord": "C",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 118,
+    "startFrame": 4720,
+    "chord": "G",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 119,
+    "startFrame": 4760,
+    "chord": "D",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 120,
+    "startFrame": 4800,
+    "chord": "Em",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 121,
+    "startFrame": 4840,
+    "chord": "C",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 122,
+    "startFrame": 4880,
+    "chord": "D",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 123,
+    "startFrame": 4920,
+    "chord": "B7",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 124,
+    "startFrame": 4960,
+    "chord": "Em",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 125,
+    "startFrame": 5000,
+    "chord": "C",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 126,
+    "startFrame": 5040,
+    "chord": "G",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 127,
+    "startFrame": 5080,
+    "chord": "D",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 128,
+    "startFrame": 5120,
+    "chord": "Em",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 129,
+    "startFrame": 5160,
+    "chord": "C",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 130,
+    "startFrame": 5200,
+    "chord": "D",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 131,
+    "startFrame": 5240,
+    "chord": "B7",
+    "line": [
+      76,
+      79,
+      83,
+      81,
+      79,
+      76,
+      78,
+      75
+    ]
+  },
+  {
+    "bar": 132,
+    "startFrame": 5280,
+    "chord": "D9",
+    "line": []
+  },
+  {
+    "bar": 133,
+    "startFrame": 5320,
+    "chord": "AC",
+    "line": []
+  },
+  {
+    "bar": 134,
+    "startFrame": 5360,
+    "chord": "Bs",
+    "line": []
+  },
+  {
+    "bar": 135,
+    "startFrame": 5400,
+    "chord": "Gmaj",
+    "line": []
+  },
+  {
+    "bar": 136,
+    "startFrame": 5440,
+    "chord": "Ds",
+    "line": []
+  },
+  {
+    "bar": 137,
+    "startFrame": 5480,
+    "chord": "D9",
+    "line": []
+  },
+  {
+    "bar": 138,
+    "startFrame": 5520,
+    "chord": "AC",
+    "line": []
+  },
+  {
+    "bar": 139,
+    "startFrame": 5560,
+    "chord": "Bs",
+    "line": []
+  },
+  {
+    "bar": 140,
+    "startFrame": 5600,
+    "chord": "Gmaj",
+    "line": []
+  },
+  {
+    "bar": 141,
+    "startFrame": 5640,
+    "chord": "Ds",
+    "line": []
+  },
+  {
+    "bar": 142,
+    "startFrame": 5680,
+    "chord": "Ds",
+    "line": []
+  },
+  {
+    "bar": 143,
+    "startFrame": 5720,
+    "chord": "Ds",
+    "line": []
+  }
+]

@@ -1,0 +1,42 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large rendered media, audio stems, and intermediate caches
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.npy
+*.npz
+*.ts
+*.nbc
+*.nbi
+*.onnx
+*.exe
+*.bin
+*.pdf
+
+# Build caches & intermediate drafts
+**/cache/
+**/master/
+**/render/
+**/drafts/
+out/cut/
+out/feature/
+out/plates/
+out/audio/
+out/lookdev/*.png
+v7/review/drafts/
+v9/review/drafts/
+v9/review/*_1080p_*.jpg
+v9/review/*_4K_*.jpg
+v7/review/*_1080p_*.jpg
+v7/review/*_4K_*.jpg
+
+# Third-party game extracts & large reference downloads (do not redistribute)
+refs/
